@@ -23,14 +23,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-11-28"
+  "ultima": "2026-11-29"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105287",
-   "j105291",
-   "j105327",
    "j105350",
    "j105351",
    "j105359",
@@ -88,6 +85,9 @@
    "j88061",
    "j88194",
    "j91255",
+   "j91429",
+   "j91465",
+   "j91489",
    "j91678",
    "j91701",
    "j91740",
@@ -530,24 +530,24 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 516,
+   "v": 517,
    "c": 0,
    "av": 516,
    "ac": 0
   },
-  "hora": "2026-11-29T00"
+  "hora": "2026-11-29T07"
  },
  "_metricas": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "badge": {
-   "despegue-tienda": 214,
-   "despegue-sala": 102,
-   "despegue-imperio": 81,
-   "despegue-mina": 107,
-   "arena-plata": 147,
-   "despegue-domino": 70,
-   "despegue-bingo": 74,
-   "despegue-cartas": 80
+   "despegue-tienda": 215,
+   "despegue-sala": 103,
+   "despegue-imperio": 82,
+   "despegue-mina": 108,
+   "arena-plata": 149,
+   "despegue-domino": 71,
+   "despegue-bingo": 75,
+   "despegue-cartas": 81
   }
  },
  "_ranking_sem": {
@@ -556,17 +556,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué pesa más: 1 kg de hierro o 1 kg de plumas?",
+   "q": "Si tienes 3 manzanas y te comes 1, ¿cuántas te quedan?",
    "opts": [
-    "El hierro",
-    "Las plumas",
-    "Pesan igual"
+    "3",
+    "2",
+    "1"
    ],
-   "k": 2,
-   "abierta": null,
+   "k": 1,
+   "abierta": "2026-11-29T03:23:05.794462-04:00",
    "respuestas": {},
-   "rondas": 17,
-   "proximo": "2026-11-28T22:49:00.247069-04:00"
+   "rondas": 18,
+   "proximo": null
   }
  },
  "_guerra": {
@@ -591,10 +591,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-11-28",
-  "lecturas": 22,
-  "aperturas": 1022,
-  "rondas": 1675
+  "dia": "2026-11-29",
+  "lecturas": 23,
+  "aperturas": 1039,
+  "rondas": 1720
  },
  "_pagos_visaprep": {
   "uuids": []
