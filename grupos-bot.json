@@ -23,12 +23,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-11-29"
+  "ultima": "2026-11-30"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105350",
    "j105351",
    "j105359",
    "j105386",
@@ -50,6 +49,7 @@
    "j105618",
    "j105621",
    "j105661",
+   "j105752",
    "j16015",
    "j17097",
    "j17489",
@@ -535,23 +535,23 @@
    "av": 519,
    "ac": 0
   },
-  "hora": "2026-11-30T03"
+  "hora": "2026-11-30T14"
  },
  "_metricas": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "badge": {
-   "despegue-tienda": 215,
-   "despegue-sala": 103,
-   "despegue-imperio": 82,
-   "despegue-mina": 108,
-   "arena-plata": 149,
-   "despegue-domino": 71,
-   "despegue-bingo": 75,
-   "despegue-cartas": 81
+   "despegue-tienda": 216,
+   "despegue-sala": 104,
+   "despegue-imperio": 83,
+   "despegue-mina": 109,
+   "arena-plata": 150,
+   "despegue-domino": 72,
+   "despegue-bingo": 76,
+   "despegue-cartas": 82
   }
  },
  "_ranking_sem": {
-  "semana": "2026-W48",
+  "semana": "2026-W49",
   "grupos": {}
  },
  "_retos": {
@@ -570,7 +570,7 @@
   }
  },
  "_guerra": {
-  "semana": "2026-W48",
+  "semana": "2026-W49",
   "activa": true,
   "hp": {
    "caiman": 500,
@@ -591,10 +591,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-11-29",
-  "lecturas": 23,
-  "aperturas": 1039,
-  "rondas": 1720
+  "dia": "2026-11-30",
+  "lecturas": 24,
+  "aperturas": 1058,
+  "rondas": 1754
  },
  "_pagos_visaprep": {
   "uuids": []
