@@ -4,8 +4,8 @@
    "title": "Despegue Digital Negocios Cuba",
    "username": "DespegueDigitalCuba",
    "activo": true,
-   "ultima": "2026-11-29",
-   "posts": 68
+   "ultima": "2026-12-01",
+   "posts": 69
   },
   "8600965049": {
    "title": "",
@@ -16,7 +16,7 @@
   }
  },
  "_canal": {
-  "ultima": "2026-11-29"
+  "ultima": "2026-12-01"
  },
  "_pagos": {
   "total": 0,
@@ -28,12 +28,6 @@
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105359",
-   "j105386",
-   "j105393",
-   "j105402",
-   "j105403",
-   "j105466",
    "j105477",
    "j105478",
    "j105497",
@@ -50,6 +44,8 @@
    "j105661",
    "j105750",
    "j105752",
+   "j105760",
+   "j105761",
    "j16015",
    "j17097",
    "j17489",
@@ -272,6 +268,10 @@
    "social-media-specialist-16775",
    "spanish-tiktok-manager-83562",
    "telegram-crypto-community-managers-16262",
+   "v18944",
+   "v18954",
+   "v18969",
+   "v19010",
    "v19011",
    "v19018",
    "v19019",
@@ -530,12 +530,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 522,
+   "v": 523,
    "c": 0,
    "av": 522,
    "ac": 0
   },
-  "hora": "2026-12-01T05"
+  "hora": "2026-12-01T23"
  },
  "_metricas": {
   "fecha": "2026-12-01",
