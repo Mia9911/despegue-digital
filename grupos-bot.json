@@ -23,15 +23,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-02"
+  "ultima": "2026-12-03"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105563",
-   "j105566",
-   "j105567",
-   "j105568",
    "j105570",
    "j105571",
    "j105597",
@@ -44,6 +40,9 @@
    "j105755",
    "j105760",
    "j105761",
+   "j105765",
+   "j105778",
+   "j105779",
    "j16015",
    "j17097",
    "j17489",
@@ -526,28 +525,29 @@
    "v19614",
    "v19669",
    "v19691",
+   "v19693",
    "video-editor-and-graphic-designer-96026",
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 525,
+   "v": 526,
    "c": 0,
    "av": 525,
    "ac": 0
   },
-  "hora": "2026-12-02T18"
+  "hora": "2026-12-03T19"
  },
  "_metricas": {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "badge": {
-   "despegue-tienda": 219,
-   "despegue-sala": 106,
-   "despegue-imperio": 85,
-   "despegue-mina": 111,
-   "arena-plata": 155,
-   "despegue-domino": 74,
-   "despegue-bingo": 78,
-   "despegue-cartas": 84
+   "despegue-tienda": 220,
+   "despegue-sala": 107,
+   "despegue-imperio": 86,
+   "despegue-mina": 112,
+   "arena-plata": 156,
+   "despegue-domino": 75,
+   "despegue-bingo": 79,
+   "despegue-cartas": 85
   }
  },
  "_ranking_sem": {
@@ -556,17 +556,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué sigue? 4, 10, 16, 22, 28, …",
+   "q": "Un ladrillo pesa 1 kg más medio ladrón... digo, medio ladrillo. ¿Cuánto pesa?",
    "opts": [
-    "28",
-    "34",
-    "40"
+    "1 kg",
+    "1.5 kg",
+    "2 kg"
    ],
-   "k": 1,
-   "abierta": null,
+   "k": 2,
+   "abierta": "2026-12-03T15:44:32.036673-04:00",
    "respuestas": {},
-   "rondas": 19,
-   "proximo": "2026-12-03T14:19:33.761389-04:00"
+   "rondas": 20,
+   "proximo": null
   }
  },
  "_guerra": {
@@ -591,10 +591,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-02",
-  "lecturas": 26,
-  "aperturas": 1092,
-  "rondas": 1817
+  "dia": "2026-12-03",
+  "lecturas": 27,
+  "aperturas": 1103,
+  "rondas": 1845
  },
  "_pagos_visaprep": {
   "uuids": []
