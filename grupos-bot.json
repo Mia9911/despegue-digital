@@ -23,13 +23,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-03"
+  "ultima": "2026-12-04"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105570",
-   "j105571",
    "j105597",
    "j105615",
    "j105618",
@@ -43,6 +41,7 @@
    "j105765",
    "j105778",
    "j105779",
+   "j105781",
    "j16015",
    "j17097",
    "j17489",
@@ -265,6 +264,7 @@
    "social-media-specialist-16775",
    "spanish-tiktok-manager-83562",
    "telegram-crypto-community-managers-16262",
+   "v18801",
    "v18819",
    "v18944",
    "v18954",
@@ -530,24 +530,24 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 526,
+   "v": 530,
    "c": 0,
-   "av": 525,
+   "av": 530,
    "ac": 0
   },
-  "hora": "2026-12-03T19"
+  "hora": "2026-12-04T09"
  },
  "_metricas": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "badge": {
-   "despegue-tienda": 220,
-   "despegue-sala": 107,
-   "despegue-imperio": 86,
-   "despegue-mina": 112,
-   "arena-plata": 156,
-   "despegue-domino": 75,
-   "despegue-bingo": 79,
-   "despegue-cartas": 85
+   "despegue-tienda": 221,
+   "despegue-sala": 108,
+   "despegue-imperio": 87,
+   "despegue-mina": 113,
+   "arena-plata": 158,
+   "despegue-domino": 76,
+   "despegue-bingo": 80,
+   "despegue-cartas": 86
   }
  },
  "_ranking_sem": {
@@ -591,10 +591,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-03",
-  "lecturas": 27,
-  "aperturas": 1103,
-  "rondas": 1845
+  "dia": "2026-12-04",
+  "lecturas": 28,
+  "aperturas": 1117,
+  "rondas": 1864
  },
  "_pagos_visaprep": {
   "uuids": []
