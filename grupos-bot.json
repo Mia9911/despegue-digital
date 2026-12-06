@@ -4,8 +4,8 @@
    "title": "Despegue Digital Negocios Cuba",
    "username": "DespegueDigitalCuba",
    "activo": true,
-   "ultima": "2026-12-05",
-   "posts": 71
+   "ultima": "2026-12-06",
+   "posts": 72
   },
   "8600965049": {
    "title": "",
@@ -16,7 +16,7 @@
   }
  },
  "_canal": {
-  "ultima": "2026-12-05"
+  "ultima": "2026-12-06"
  },
  "_pagos": {
   "total": 0,
@@ -28,7 +28,6 @@
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105621",
    "j105661",
    "j105750",
    "j105752",
@@ -42,6 +41,7 @@
    "j105784",
    "j105790",
    "j105798",
+   "j105842",
    "j16015",
    "j17097",
    "j17489",
@@ -530,12 +530,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 542,
+   "v": 543,
    "c": 0,
    "av": 542,
    "ac": 0
   },
-  "hora": "2026-12-06T17"
+  "hora": "2026-12-06T22"
  },
  "_metricas": {
   "fecha": "2026-12-06",
@@ -563,10 +563,10 @@
     "28"
    ],
    "k": 2,
-   "abierta": "2026-12-05T20:18:43.485893-04:00",
+   "abierta": null,
    "respuestas": {},
    "rondas": 21,
-   "proximo": null
+   "proximo": "2026-12-07T18:54:34.961789-04:00"
   }
  },
  "_guerra": {
