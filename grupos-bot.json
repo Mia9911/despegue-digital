@@ -30,12 +30,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-11"
+  "ultima": "2026-12-12"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105781",
    "j105784",
    "j105790",
    "j105798",
@@ -46,6 +45,7 @@
    "j105959",
    "j105962",
    "j105965",
+   "j106001",
    "j16015",
    "j17097",
    "j17489",
@@ -537,24 +537,24 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 561,
+   "v": 562,
    "c": 0,
    "av": 561,
    "ac": 0
   },
-  "hora": "2026-12-12T03"
+  "hora": "2026-12-12T17"
  },
  "_metricas": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "badge": {
-   "despegue-tienda": 228,
-   "despegue-sala": 115,
-   "despegue-imperio": 94,
-   "despegue-mina": 120,
-   "arena-plata": 165,
-   "despegue-domino": 83,
-   "despegue-bingo": 87,
-   "despegue-cartas": 93
+   "despegue-tienda": 230,
+   "despegue-sala": 116,
+   "despegue-imperio": 95,
+   "despegue-mina": 121,
+   "arena-plata": 166,
+   "despegue-domino": 84,
+   "despegue-bingo": 88,
+   "despegue-cartas": 94
   }
  },
  "_ranking_sem": {
@@ -563,17 +563,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué sigue? 8, 15, 22, 29, 36, …",
+   "q": "¿Qué sigue? 2, 4, 6, 8, 10, …",
    "opts": [
-    "36",
-    "57",
-    "43"
+    "12",
+    "14",
+    "16"
    ],
-   "k": 2,
-   "abierta": null,
+   "k": 0,
+   "abierta": "2026-12-12T13:22:04.248074-04:00",
    "respuestas": {},
-   "rondas": 23,
-   "proximo": "2026-12-12T05:28:24.608926-04:00"
+   "rondas": 24,
+   "proximo": null
   }
  },
  "_guerra": {
@@ -598,10 +598,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-11",
-  "lecturas": 35,
-  "aperturas": 1190,
-  "rondas": 1977
+  "dia": "2026-12-12",
+  "lecturas": 36,
+  "aperturas": 1201,
+  "rondas": 1997
  },
  "_pagos_visaprep": {
   "uuids": []
