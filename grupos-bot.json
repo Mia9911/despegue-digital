@@ -30,7 +30,7 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-13"
+  "ultima": "2026-12-14"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
@@ -537,28 +537,28 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 567,
+   "v": 568,
    "c": 0,
    "av": 567,
    "ac": 0
   },
-  "hora": "2026-12-13T23"
+  "hora": "2026-12-14T10"
  },
  "_metricas": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "badge": {
-   "despegue-tienda": 231,
-   "despegue-sala": 117,
-   "despegue-imperio": 96,
-   "despegue-mina": 122,
-   "arena-plata": 167,
-   "despegue-domino": 85,
-   "despegue-bingo": 89,
-   "despegue-cartas": 95
+   "despegue-tienda": 232,
+   "despegue-sala": 118,
+   "despegue-imperio": 97,
+   "despegue-mina": 123,
+   "arena-plata": 168,
+   "despegue-domino": 86,
+   "despegue-bingo": 90,
+   "despegue-cartas": 96
   }
  },
  "_ranking_sem": {
-  "semana": "2026-W50",
+  "semana": "2026-W51",
   "grupos": {}
  },
  "_retos": {
@@ -577,7 +577,7 @@
   }
  },
  "_guerra": {
-  "semana": "2026-W50",
+  "semana": "2026-W51",
   "activa": true,
   "hp": {
    "caiman": 500,
@@ -598,10 +598,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-13",
-  "lecturas": 37,
-  "aperturas": 1207,
-  "rondas": 2003
+  "dia": "2026-12-14",
+  "lecturas": 38,
+  "aperturas": 1212,
+  "rondas": 2009
  },
  "_pagos_visaprep": {
   "uuids": []
