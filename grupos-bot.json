@@ -30,12 +30,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-15"
+  "ultima": "2026-12-16"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105883",
    "j105884",
    "j105952",
    "j105959",
@@ -533,28 +532,29 @@
    "v19691",
    "v19693",
    "v19793",
+   "v19801",
    "video-editor-and-graphic-designer-96026",
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 571,
+   "v": 573,
    "c": 0,
-   "av": 570,
+   "av": 573,
    "ac": 0
   },
-  "hora": "2026-12-16T03"
+  "hora": "2026-12-16T14"
  },
  "_metricas": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "badge": {
-   "despegue-tienda": 233,
-   "despegue-sala": 119,
-   "despegue-imperio": 98,
-   "despegue-mina": 124,
-   "arena-plata": 169,
-   "despegue-domino": 87,
-   "despegue-bingo": 91,
-   "despegue-cartas": 97
+   "despegue-tienda": 234,
+   "despegue-sala": 120,
+   "despegue-imperio": 99,
+   "despegue-mina": 125,
+   "arena-plata": 170,
+   "despegue-domino": 88,
+   "despegue-bingo": 92,
+   "despegue-cartas": 98
   }
  },
  "_ranking_sem": {
@@ -598,10 +598,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-15",
-  "lecturas": 39,
-  "aperturas": 1222,
-  "rondas": 2027
+  "dia": "2026-12-16",
+  "lecturas": 40,
+  "aperturas": 1229,
+  "rondas": 2037
  },
  "_pagos_visaprep": {
   "uuids": []
