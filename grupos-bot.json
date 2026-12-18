@@ -537,12 +537,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 584,
+   "v": 585,
    "c": 0,
-   "av": 582,
+   "av": 585,
    "ac": 0
   },
-  "hora": "2026-12-18T08"
+  "hora": "2026-12-18T15"
  },
  "_metricas": {
   "fecha": "2026-12-18",
@@ -605,5 +605,16 @@
  },
  "_pagos_visaprep": {
   "uuids": []
+ },
+ "_socios": {
+  "7329135253": {
+   "nombre": "44162",
+   "username": "",
+   "saldo": 0,
+   "referidos": 0,
+   "padre": null,
+   "avisado": 0,
+   "qvapay": ""
+  }
  }
 }
