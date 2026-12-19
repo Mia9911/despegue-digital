@@ -20,6 +20,13 @@
    "activo": false,
    "ultima": "",
    "posts": 0
+  },
+  "5986364029": {
+   "title": "",
+   "username": "",
+   "activo": false,
+   "ultima": "",
+   "posts": 0
   }
  },
  "_canal": {
@@ -537,12 +544,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 587,
+   "v": 588,
    "c": 0,
-   "av": 585,
+   "av": 588,
    "ac": 0
   },
-  "hora": "2026-12-18T23"
+  "hora": "2026-12-19T01"
  },
  "_metricas": {
   "fecha": "2026-12-18",
