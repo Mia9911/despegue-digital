@@ -544,12 +544,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 590,
+   "v": 591,
    "c": 0,
-   "av": 588,
+   "av": 591,
    "ac": 0
   },
-  "hora": "2026-12-19T07"
+  "hora": "2026-12-19T08"
  },
  "_metricas": {
   "fecha": "2026-12-19",
@@ -570,17 +570,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué sigue? 3, 12, 21, 30, 39, …",
+   "q": "Si tienes 3 manzanas y te comes 1, ¿cuántas te quedan?",
    "opts": [
-    "57",
-    "48",
-    "39"
+    "3",
+    "2",
+    "1"
    ],
    "k": 1,
-   "abierta": null,
+   "abierta": "2026-12-19T04:30:53.528071-04:00",
    "respuestas": {},
-   "rondas": 26,
-   "proximo": "2026-12-19T04:15:06.608896-04:00"
+   "rondas": 27,
+   "proximo": null
   }
  },
  "_guerra": {
