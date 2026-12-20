@@ -4,8 +4,8 @@
    "title": "Despegue Digital Negocios Cuba",
    "username": "DespegueDigitalCuba",
    "activo": true,
-   "ultima": "2026-12-19",
-   "posts": 79
+   "ultima": "2026-12-20",
+   "posts": 80
   },
   "8600965049": {
    "title": "",
@@ -30,7 +30,7 @@
   }
  },
  "_canal": {
-  "ultima": "2026-12-19"
+  "ultima": "2026-12-20"
  },
  "_pagos": {
   "total": 0,
@@ -544,12 +544,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 609,
+   "v": 610,
    "c": 0,
-   "av": 607,
+   "av": 610,
    "ac": 0
   },
-  "hora": "2026-12-20T19"
+  "hora": "2026-12-20T21"
  },
  "_metricas": {
   "fecha": "2026-12-20",
