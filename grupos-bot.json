@@ -37,13 +37,11 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-20"
+  "ultima": "2026-12-21"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
   "vistos": [
-   "j105965",
-   "j106001",
    "j106009",
    "j106019",
    "j106030",
@@ -540,51 +538,53 @@
    "v19793",
    "v19801",
    "v19802",
+   "v19809",
+   "v19811",
    "video-editor-and-graphic-designer-96026",
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 613,
+   "v": 614,
    "c": 0,
    "av": 613,
    "ac": 0
   },
-  "hora": "2026-12-21T01"
+  "hora": "2026-12-21T06"
  },
  "_metricas": {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "badge": {
-   "despegue-tienda": 238,
-   "despegue-sala": 124,
-   "despegue-imperio": 103,
-   "despegue-mina": 129,
-   "arena-plata": 174,
-   "despegue-domino": 92,
-   "despegue-bingo": 96,
-   "despegue-cartas": 102
+   "despegue-tienda": 240,
+   "despegue-sala": 125,
+   "despegue-imperio": 104,
+   "despegue-mina": 130,
+   "arena-plata": 175,
+   "despegue-domino": 93,
+   "despegue-bingo": 97,
+   "despegue-cartas": 103
   }
  },
  "_ranking_sem": {
-  "semana": "2026-W51",
+  "semana": "2026-W52",
   "grupos": {}
  },
  "_retos": {
   "-1003939536300": {
-   "q": "Si tienes 3 manzanas y te comes 1, ¿cuántas te quedan?",
+   "q": "¿Qué sigue? 9, 17, 25, 33, 41, …",
    "opts": [
-    "3",
-    "2",
-    "1"
+    "41",
+    "65",
+    "49"
    ],
-   "k": 1,
-   "abierta": null,
+   "k": 2,
+   "abierta": "2026-12-21T02:11:24.111718-04:00",
    "respuestas": {},
-   "rondas": 27,
-   "proximo": "2026-12-21T01:01:43.403170-04:00"
+   "rondas": 28,
+   "proximo": null
   }
  },
  "_guerra": {
-  "semana": "2026-W51",
+  "semana": "2026-W52",
   "activa": true,
   "hp": {
    "caiman": 500,
@@ -605,10 +605,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-20",
-  "lecturas": 44,
-  "aperturas": 1244,
-  "rondas": 2059
+  "dia": "2026-12-21",
+  "lecturas": 45,
+  "aperturas": 1250,
+  "rondas": 2070
  },
  "_pagos_visaprep": {
   "uuids": []
