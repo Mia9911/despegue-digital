@@ -37,7 +37,7 @@
   "uuids": []
  },
  "_agenda": {
-  "ultima": "2026-12-22"
+  "ultima": "2026-12-23"
  },
  "_radar_lx": {
   "ultima": "2026-09-29",
@@ -544,24 +544,24 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 629,
+   "v": 630,
    "c": 0,
    "av": 628,
    "ac": 0
   },
-  "hora": "2026-12-23T03"
+  "hora": "2026-12-23T09"
  },
  "_metricas": {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "badge": {
-   "despegue-tienda": 241,
-   "despegue-sala": 126,
-   "despegue-imperio": 105,
-   "despegue-mina": 131,
-   "arena-plata": 176,
-   "despegue-domino": 94,
-   "despegue-bingo": 98,
-   "despegue-cartas": 104
+   "despegue-tienda": 242,
+   "despegue-sala": 127,
+   "despegue-imperio": 106,
+   "despegue-mina": 132,
+   "arena-plata": 177,
+   "despegue-domino": 95,
+   "despegue-bingo": 99,
+   "despegue-cartas": 105
   }
  },
  "_ranking_sem": {
@@ -605,10 +605,10 @@
   ]
  },
  "_vig_arena": {
-  "dia": "2026-12-22",
-  "lecturas": 46,
-  "aperturas": 1254,
-  "rondas": 2078
+  "dia": "2026-12-23",
+  "lecturas": 47,
+  "aperturas": 1264,
+  "rondas": 2089
  },
  "_pagos_visaprep": {
   "uuids": []
