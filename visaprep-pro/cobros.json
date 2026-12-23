@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-11-30T03:47:55Z",
+ "updated_at": "2026-12-23T09:07:41Z",
  "vip": [
   {
-   "uuid": "ac55f46b-e522-4558-9890-0b837ad30324",
-   "url": "https://www.qvapay.com/pay/ac55f46b-e522-4558-9890-0b837ad30324",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "9250a11f-7280-4e67-b8c9-81f705f7541b",
+   "url": "https://www.qvapay.com/pay/9250a11f-7280-4e67-b8c9-81f705f7541b",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   },
   {
-   "uuid": "7b9b6a84-8b62-43df-9136-eb7e7857e413",
-   "url": "https://www.qvapay.com/pay/7b9b6a84-8b62-43df-9136-eb7e7857e413",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "a71781dd-a50f-466b-ac99-f8d6ef0752e9",
+   "url": "https://www.qvapay.com/pay/a71781dd-a50f-466b-ac99-f8d6ef0752e9",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   },
   {
-   "uuid": "f79e5fce-2586-4fd6-802c-e423a7b3c9f5",
-   "url": "https://www.qvapay.com/pay/f79e5fce-2586-4fd6-802c-e423a7b3c9f5",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "e7cc09b1-5c78-4685-87e6-efb001571e94",
+   "url": "https://www.qvapay.com/pay/e7cc09b1-5c78-4685-87e6-efb001571e94",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   },
   {
-   "uuid": "689c39b3-0401-41db-9fb5-c91458f79793",
-   "url": "https://www.qvapay.com/pay/689c39b3-0401-41db-9fb5-c91458f79793",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "48d8dc7f-0d7f-4058-9da1-64d01ad7c974",
+   "url": "https://www.qvapay.com/pay/48d8dc7f-0d7f-4058-9da1-64d01ad7c974",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   },
   {
-   "uuid": "0e4962d2-8ea6-4b20-b9d8-2af6aff7856d",
-   "url": "https://www.qvapay.com/pay/0e4962d2-8ea6-4b20-b9d8-2af6aff7856d",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "06dfb486-e132-43eb-a70b-743b6953a500",
+   "url": "https://www.qvapay.com/pay/06dfb486-e132-43eb-a70b-743b6953a500",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   },
   {
-   "uuid": "f620de80-5fbb-4115-8bbf-5e667a6d2d7f",
-   "url": "https://www.qvapay.com/pay/f620de80-5fbb-4115-8bbf-5e667a6d2d7f",
-   "expire_at": "2026-12-30T03:47:54.000Z"
+   "uuid": "b6079c38-7d65-4a22-ad40-56fc277697fe",
+   "url": "https://www.qvapay.com/pay/b6079c38-7d65-4a22-ad40-56fc277697fe",
+   "expire_at": "2027-01-22T09:07:40.000Z"
   }
  ]
 }
