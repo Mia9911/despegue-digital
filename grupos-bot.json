@@ -544,12 +544,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 628,
+   "v": 629,
    "c": 0,
    "av": 628,
    "ac": 0
   },
-  "hora": "2026-12-23T02"
+  "hora": "2026-12-23T03"
  },
  "_metricas": {
   "fecha": "2026-12-22",
@@ -570,17 +570,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué sigue? 9, 17, 25, 33, 41, …",
+   "q": "¿Qué pesa más: 1 kg de hierro o 1 kg de plumas?",
    "opts": [
-    "41",
-    "65",
-    "49"
+    "El hierro",
+    "Las plumas",
+    "Pesan igual"
    ],
    "k": 2,
-   "abierta": null,
+   "abierta": "2026-12-22T23:41:39.424258-04:00",
    "respuestas": {},
-   "rondas": 28,
-   "proximo": "2026-12-22T23:31:08.023566-04:00"
+   "rondas": 29,
+   "proximo": null
   }
  },
  "_guerra": {
