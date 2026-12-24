@@ -544,12 +544,12 @@
    "web3-marketing-87098"
   ],
   "gig": {
-   "v": 636,
+   "v": 637,
    "c": 0,
    "av": 635,
    "ac": 0
   },
-  "hora": "2026-12-23T22"
+  "hora": "2026-12-24T01"
  },
  "_metricas": {
   "fecha": "2026-12-23",
@@ -577,10 +577,10 @@
     "Pesan igual"
    ],
    "k": 2,
-   "abierta": "2026-12-22T23:41:39.424258-04:00",
+   "abierta": null,
    "respuestas": {},
    "rondas": 29,
-   "proximo": null
+   "proximo": "2026-12-24T21:46:59.738191-04:00"
   }
  },
  "_guerra": {
