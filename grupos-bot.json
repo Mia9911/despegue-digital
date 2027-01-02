@@ -549,7 +549,7 @@
    "av": 671,
    "ac": 0
   },
-  "hora": "2027-01-01T21"
+  "hora": "2027-01-02T00"
  },
  "_metricas": {
   "fecha": "2027-01-01",
@@ -570,17 +570,17 @@
  },
  "_retos": {
   "-1003939536300": {
-   "q": "¿Qué sigue? Z, X, C, V, …",
+   "q": "La mitad de 2, más 2. ¿Cuánto es?",
    "opts": [
-    "B",
-    "N",
-    "A"
+    "3",
+    "2",
+    "4"
    ],
    "k": 0,
-   "abierta": null,
+   "abierta": "2027-01-01T20:33:59.144515-04:00",
    "respuestas": {},
-   "rondas": 33,
-   "proximo": "2027-01-01T18:49:50.226932-04:00"
+   "rondas": 34,
+   "proximo": null
   }
  },
  "_guerra": {
